@@ -1,0 +1,177 @@
+- generic [ref=e1]:
+  - generic: 
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Top Menu" [level=1] [ref=e5]
+        - button "Expand project menu" [ref=e7] [cursor=pointer]:
+          - generic [ref=e8]: 
+          - text: 
+        - link "Click here to skip over the menu and go to the content" [ref=e9] [cursor=pointer]:
+          - /url: ""
+          - text: Jump to content
+        - list [ref=e10]:
+          - listitem "View all projects" [ref=e11]:
+            - button "Devops " [ref=e14] [cursor=pointer]:
+              - generic [ref=e15]: Devops
+              - generic [ref=e16]: 
+          - listitem [ref=e17]:
+            - link "Open quick add menu" [ref=e18] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e19]: 
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Search
+          - button "Search" [ref=e25] [cursor=pointer]:
+            - generic [ref=e27]: 
+        - list [ref=e28]:
+          - text: 
+          - listitem "To notification center" [ref=e29]:
+            - link "3" [ref=e48] [cursor=pointer]:
+              - /url: /notifications
+              - generic [ref=e33]: 
+              - generic [ref=e49]: "3"
+          - text:  
+          - listitem [ref=e34]:
+            - link "SS" [ref=e35] [cursor=pointer]:
+              - /url: "#"
+              - generic "Shubhanshu Sahu" [ref=e38]: SS
+    - generic [ref=e39]:
+      - text:                           
+      - main [ref=e40]:
+        - generic [ref=e41]:
+          - heading "Content" [level=1] [ref=e42]
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - generic [ref=e57]:
+                - 'button "Status To Do: Edit" [ref=e62]': To Do
+                - 'button "Type Task: Edit" [ref=e67]': Task
+              - list:  
+            - generic [ref=e68]:
+              - generic [ref=e69]:
+                - form [ref=e76]:
+                  - generic [ref=e77]: Subject
+                  - textbox "Subject" [ref=e79]: New hire onboarding access request
+                - form [ref=e88]:
+                  - generic [ref=e89]: Description
+                  - generic [ref=e94]:
+                    - toolbar "Editor toolbar" [ref=e96]:
+                      - generic [ref=e97]:
+                        - button "Choose heading" [ref=e348]:
+                          - generic [ref=e100]: Choose heading
+                          - img
+                        - button "Bold" [ref=e102]:
+                          - img [ref=e103]
+                        - button "Italic" [ref=e105]:
+                          - img [ref=e106]
+                        - button "Strikethrough" [ref=e108]:
+                          - img [ref=e109]
+                        - button "Code" [ref=e112]:
+                          - img [ref=e113]
+                        - button "Insert code snippet" [ref=e115]:
+                          - img [ref=e116]
+                        - button "Link" [ref=e122]:
+                          - img [ref=e123]
+                        - button "Bulleted List" [pressed] [ref=e125]:
+                          - img [ref=e126]
+                        - button "Numbered List" [ref=e128]:
+                          - img [ref=e129]
+                        - button "To-do List" [ref=e131]:
+                          - img [ref=e132]
+                        - button "Insert image" [ref=e135]:
+                          - img [ref=e136]
+                      - button "Show more items" [ref=e140]:
+                        - img [ref=e141]
+                    - textbox "Rich Text Editor, main" [active] [ref=e146]:
+                      - paragraph [ref=e147]: "Requested access (per LMS-ES KT) :"
+                      - paragraph [ref=e349]
+                      - list [ref=e350]:
+                        - listitem [ref=e351]: Devtron
+                        - listitem [ref=e352]: "- Grafana"
+                - generic [ref=e148]:
+                  - heading "People" [level=3] [ref=e151]
+                  - generic [ref=e152]:
+                    - generic [ref=e153]:
+                      - generic [ref=e156]: Assignee
+                      - form [ref=e163]:
+                        - generic [ref=e164]: Assignee
+                        - listbox [ref=e169]:
+                          - generic [ref=e171]:
+                            - generic [ref=e172]: Type to search
+                            - combobox [ref=e174]
+                    - generic [ref=e176]:
+                      - generic [ref=e179]: Accountable
+                      - form [ref=e186]:
+                        - generic [ref=e187]: Accountable
+                        - listbox [ref=e192]:
+                          - generic [ref=e194]:
+                            - generic [ref=e195]: Type to search
+                            - combobox [ref=e197]
+                - generic [ref=e199]:
+                  - heading "Estimates and time" [level=3] [ref=e202]
+                  - generic [ref=e203]:
+                    - generic [ref=e204]:
+                      - generic [ref=e207]: Estimated time
+                      - form [ref=e214]:
+                        - generic [ref=e215]: Estimated time
+                        - spinbutton "Estimated time" [ref=e217]: "0"
+                    - generic [ref=e218]:
+                      - generic [ref=e221]: Remaining hours
+                      - form [ref=e228]:
+                        - generic [ref=e229]: Remaining hours
+                        - spinbutton "Remaining hours" [ref=e231]: "0"
+                - generic [ref=e232]:
+                  - heading "Details" [level=3] [ref=e235]
+                  - generic [ref=e236]:
+                    - generic [ref=e237]:
+                      - generic [ref=e240]: Date
+                      - form [ref=e247]:
+                        - generic [ref=e248]: Start date
+                        - textbox [ref=e250]: no start date - no finish date
+                    - generic [ref=e251]:
+                      - generic [ref=e254]: Category
+                      - form [ref=e261]:
+                        - generic [ref=e262]: Category
+                        - listbox [ref=e265]:
+                          - generic [ref=e266]:
+                            - combobox [ref=e269]
+                            - generic "Clear all" [ref=e270] [cursor=pointer]:
+                              - generic: ×
+                    - generic [ref=e272]:
+                      - generic [ref=e275]: Version
+                      - form [ref=e282]:
+                        - generic [ref=e283]: Version
+                        - listbox [ref=e286]:
+                          - generic [ref=e287]:
+                            - combobox [ref=e290]
+                            - generic "Clear all" [ref=e291] [cursor=pointer]:
+                              - generic: ×
+                    - generic [ref=e293]:
+                      - generic [ref=e296]: Priority *
+                      - form [ref=e303]:
+                        - generic [ref=e304]: Priority
+                        - listbox [ref=e307]:
+                          - generic [ref=e309]:
+                            - generic [ref=e310]: Medium
+                            - combobox [ref=e312]
+                    - generic [ref=e314]:
+                      - generic [ref=e317]: JIRA Reference No
+                      - form [ref=e324]:
+                        - generic [ref=e325]: JIRA Reference No
+                        - textbox "JIRA Reference No" [ref=e327]
+              - generic [ref=e329]:
+                - heading "Attachments" [level=3] [ref=e332]
+                - generic "Add attachments" [ref=e334]:
+                  - button "Drop files here or click to add files" [ref=e335] [cursor=pointer]:
+                    - generic [ref=e336]:
+                      - generic [ref=e338]: 
+                      - generic [ref=e339]:
+                        - text: Drop files here
+                        - text: or click to add files
+            - generic [ref=e341]:
+              - button "Save" [ref=e342] [cursor=pointer]:
+                - generic [ref=e344]: 
+                - text: Save
+              - button "Cancel" [ref=e345] [cursor=pointer]:
+                - generic [ref=e347]: 
+                - text: Cancel

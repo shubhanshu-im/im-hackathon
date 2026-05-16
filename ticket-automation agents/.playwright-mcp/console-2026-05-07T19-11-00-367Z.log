@@ -1,0 +1,14 @@
+[-1002164ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT @ https://connect.facebook.net/en_US/fbevents.js:0
+[-1004087ms] [INFO] [O11Y] [DatadogRUM] Initialized Object @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[-1001283ms] [INFO] [LOCAL_SESSION] Sidebar navigation to conversation Object @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[ -995828ms] [INFO] [COMPLETION] Starting completion request (attempt 1, mode=legacy) @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[ -982097ms] [INFO] [COMPLETION] Completion request succeeded on attempt 1 @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[ -785940ms] [WARNING] ProseMirror expects the CSS white-space property to be set, preferably to 'pre-wrap'. It is recommended to load style/prosemirror.css from the prosemirror-view package. @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/index-BiWO_RRi.js:15
+[ -769753ms] [INFO] [COMPLETION] Starting completion request (attempt 1, mode=legacy) @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[ -761724ms] [INFO] [COMPLETION] Completion request succeeded on attempt 1 @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[ -249644ms] [INFO] [COMPLETION] Starting completion request (attempt 1, mode=legacy) @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[ -242267ms] [INFO] [COMPLETION] Completion request succeeded on attempt 1 @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[  225792ms] [INFO] [COMPLETION] Starting completion request (attempt 1, mode=legacy) @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[  234569ms] [INFO] [COMPLETION] Completion request succeeded on attempt 1 @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[  337011ms] [INFO] [COMPLETION] Starting completion request (attempt 1, mode=legacy) @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1
+[  354328ms] [INFO] [COMPLETION] Completion request succeeded on attempt 1 @ https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c4b350ac1-JIzGAldN.js:1

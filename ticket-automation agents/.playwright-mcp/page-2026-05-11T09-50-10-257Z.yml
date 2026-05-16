@@ -1,0 +1,79 @@
+- generic [ref=e1]:
+  - generic: 
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Top Menu" [level=1] [ref=e5]
+        - button "Collapse project menu" [ref=e7] [cursor=pointer]:
+          - generic [ref=e8]: 
+          - text: 
+        - link "Click here to skip over the menu and go to the content" [ref=e9] [cursor=pointer]:
+          - /url: ""
+          - text: Jump to content
+        - list [ref=e10]:
+          - listitem "View all projects" [ref=e11]:
+            - button "Server Admin - Marketplace " [ref=e14] [cursor=pointer]:
+              - generic [ref=e15]: Server Admin - Marketplace
+              - generic [ref=e16]: 
+          - listitem [ref=e17]:
+            - link "Open quick add menu" [ref=e18] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e19]: 
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Search
+          - generic [ref=e24]:
+            - listbox [ref=e27]:
+              - generic [ref=e29]:
+                - generic [ref=e30]: Search ...
+                - combobox [ref=e32]
+            - button "Search" [ref=e33] [cursor=pointer]:
+              - generic [ref=e35]: 
+        - list [ref=e36]:
+          - listitem [ref=e37]:
+            - link "You are here:" [ref=e38] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e39]: 
+              - generic [ref=e40]: "You are here:"
+          - listitem "To notification center" [ref=e41]:
+            - link "3" [ref=e43] [cursor=pointer]:
+              - /url: /notifications
+              - generic [ref=e45]: 
+              - generic [ref=e46]: "3"
+          - listitem [ref=e47]:
+            - link "Help" [ref=e48] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e49]: 
+            - text: 
+          - listitem [ref=e50]:
+            - link "SS" [ref=e51] [cursor=pointer]:
+              - /url: "#"
+              - generic "Shubhanshu Sahu" [ref=e54]: SS
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - heading "Side Menu" [level=1] [ref=e57]
+        - button "Collapse project menu" [ref=e60] [cursor=pointer]:
+          - generic [ref=e62]: 
+        - list [ref=e64]:
+          - text:   
+          - listitem [ref=e65]:
+            - text: 
+            - generic [ref=e66]:
+              - link "Up" [active] [ref=e67] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e68]: 
+              - link "Work packages" [ref=e69] [cursor=pointer]:
+                - /url: https://project.intermesh.net/projects/sa/work_packages
+            - list [ref=e70]:
+              - listitem [ref=e71]:
+                - generic [ref=e75]:
+                  - generic [ref=e76]:
+                    - generic [ref=e77]: Search saved views
+                    - textbox "Search saved views" [ref=e78]:
+                      - /placeholder: Search
+                    - generic [ref=e79]: 
+                  - paragraph [ref=e80]: No items found
+                  - list [ref=e82]
+          - text:            
+      - main [ref=e83]:
+        - heading "Content" [level=1] [ref=e85]

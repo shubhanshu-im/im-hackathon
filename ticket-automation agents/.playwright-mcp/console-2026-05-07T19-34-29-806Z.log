@@ -1,0 +1,116 @@
+[    2674ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    2677ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    2715ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    4490ms] [ERROR] Blocked script execution in 'about:blank' because the document's frame is sandboxed and the 'allow-scripts' permission is not set. @ :0
+[    4614ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT @ https://googleads.g.doubleclick.net/pagead/id:0
+[    4635ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    4969ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    4971ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    4973ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    6488ms] [ERROR] Blocked script execution in 'about:blank' because the document's frame is sandboxed and the 'allow-scripts' permission is not set. @ :0
+[    6571ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT @ https://googleads.g.doubleclick.net/pagead/id:0
+[    6835ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    6859ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    7305ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://www.youtube.com/:0
+[    7309ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    7310ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    7311ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[    7935ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT @ https://www.google.com/pagead/lvz?evtid=ACd6Ktw3qKoAY7K3I1Tl7B5eLLG4eljmV9EvlDpG3_uHNFI3RIMnZXUnuBfd6WfygHFQP1S5jDLVloVku-6D0wLQHnkQOJQmwg&req_ts=1778182474&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU41fZAVuhwesdRZOO55AEfEAiDMBmw:0
+[    9871ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   14728ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/:0
+[   50343ms] [WARNING] Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://studio.youtube.com') does not match the recipient window's origin ('https://www.youtube.com'). @ https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.SwwDebEaYf8.es5.O/am=AAAAEAAAAgk/d=1/br=1/rs=AGKMywEwVryavZYw9twparNzSFKXF729tw/m=kevlar_base_module,kevlar_main_module,kevlar_base_sync_mod_chunk:3251
+[   53703ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/:0
+[   72788ms] [ERROR] requestStorageAccessFor: Permission denied. @ https://www.youtube.com/:0
+[   72792ms] [ERROR] requestStorageAccessFor: Permission denied. @ https://www.youtube.com/:0
+[   72792ms] [ERROR] requestStorageAccessFor: Permission denied. @ https://www.youtube.com/:0
+[   76620ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/:0
+[   77136ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   77139ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   77140ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   77141ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   77142ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   77143ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   80453ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/account:0
+[   83012ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   83016ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   83018ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   86211ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/account_advanced:0
+[   86498ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   86502ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   86505ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   89770ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/account:0
+[   92410ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   92414ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   92416ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   94516ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   94518ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   94522ms] TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy with name "default" already exists.
+    at <anonymous>:3:38
+    at <anonymous>:14:5
+[   97585ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/account:0
+[  126608ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT @ https://googleads.g.doubleclick.net/pagead/id:0
+[  129608ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/account:0
+[  246613ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_CLIENT @ https://googleads.g.doubleclick.net/pagead/id:0
+[  249620ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/account:0
+[  616878ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/account:0
+[  939570ms] [WARNING] The resource https://i.ytimg.com/generate_204 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.youtube.com/account:0

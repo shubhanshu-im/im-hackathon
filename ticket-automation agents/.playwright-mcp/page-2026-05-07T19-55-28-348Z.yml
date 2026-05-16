@@ -1,0 +1,55 @@
+- generic [ref=e1]:
+  - generic: 
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Top Menu" [level=1] [ref=e5]
+        - link "Click here to skip over the menu and go to the content" [ref=e6] [cursor=pointer]:
+          - /url: ""
+          - text: Jump to content
+        - list
+      - link "Home" [ref=e9] [cursor=pointer]:
+        - /url: https://project.intermesh.net/
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - generic [ref=e12]: Search
+          - generic [ref=e14]:
+            - listbox [ref=e17]:
+              - generic [ref=e19]:
+                - generic [ref=e20]: Search ...
+                - combobox [ref=e22]
+            - button "Search" [ref=e23] [cursor=pointer]:
+              - generic [ref=e25]: 
+        - list [ref=e26]:
+          - listitem [ref=e27]:
+            - link "Help" [ref=e28] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e29]: 
+            - text: 
+          - listitem [ref=e30]:
+            - link "Sign in " [ref=e31] [cursor=pointer]:
+              - /url: /login
+              - generic [ref=e32]: Sign in
+              - generic [ref=e33]: 
+              - text: 
+            - text: "* *"
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - heading "Content" [level=1] [ref=e37]
+        - generic [ref=e38]:
+          - heading "Sign in" [level=1] [ref=e39]
+          - separator [ref=e40]
+          - generic [ref=e41]:
+            - generic [ref=e42]:
+              - generic "Username" [ref=e43]: Username*
+              - textbox "Username*" [active] [ref=e46]
+            - generic [ref=e47]:
+              - generic "Password" [ref=e48]: Password*
+              - textbox "Password*" [ref=e51]
+            - generic [ref=e54]:
+              - checkbox "Stay logged in" [ref=e56]
+              - text: Stay logged in
+            - button "Sign in" [ref=e57] [cursor=pointer]
+            - link "Forgot your password?" [ref=e59] [cursor=pointer]:
+              - /url: /account/lost_password
+          - generic: "* * * * * "

@@ -1,0 +1,70 @@
+[     353ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     353ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     353ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     353ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     710ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/20052851884e755ec8c206ce825505dd?default=404&secure=true:0
+[    1861ms] [WARNING] Failed to load translation for CKEditor: Error: Cannot find module './en.js' @ https://project.intermesh.net/assets/frontend/main.d41552d17a70c360d7f8.js:0
+[    1863ms] [LOG] {resource: push.67248, macros: false, previewContext: /api/v3/projects/4, options: Object, type: full} @ https://project.intermesh.net/assets/frontend/src_vendor_ckeditor_ckeditor_js.6872842d147197a9d7e1.js:0
+[    1944ms] [WARNING] toolbarview-item-unavailable {name: macroList} 
+Read more: https://ckeditor.com/docs/ckeditor5/latest/support/error-codes.html#error-toolbarview-item-unavailable @ https://project.intermesh.net/assets/frontend/src_vendor_ckeditor_ckeditor_js.6872842d147197a9d7e1.js:0
+[    3695ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://project.intermesh.net/api/v3/versions/available_projects?filters=%5B%7B%22id%22%3A%7B%22operator%22%3A%22%3D%22%2C%22values%22%3A%5B%224%22%5D%7D%7D%5D:0
+[ 2356638ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/9064dd79fb9ccc4cc7c72dfee78514f8?default=404&secure=true:0
+[ 2356640ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/eb20854017330995126c4bfa68bd738f?default=404&secure=true:0
+[ 2356641ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/fb1216225b76ab65b6779add9bb50285?default=404&secure=true:0
+[ 2356641ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/6725ff0d344e11a2ac46d383a6f381de?default=404&secure=true:0
+[ 2356642ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/186730dc064f68cc7b3cadc846b8e78f?default=404&secure=true:0
+[ 2356754ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/15c3232cda9d265d48a5e1e99185462c?default=404&secure=true:0
+[ 2356801ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/51821a8890cf67f5966ac51dcf08558e?default=404&secure=true:0
+[ 2356802ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/03ba0fb37516d0f8f289a5c29130428c?default=404&secure=true:0
+[ 2368886ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2369624ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/6725ff0d344e11a2ac46d383a6f381de?default=404&secure=true:0
+[ 2372425ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/48e02dbe2bd2ab5a4e743fbe55b291b6?default=404&secure=true:0
+[ 2373149ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/6725ff0d344e11a2ac46d383a6f381de?default=404&secure=true:0
+[ 2373483ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/660010e3e58cf60fc375c27855c4eb0c?default=404&secure=true:0
+[ 2391191ms] [WARNING] Failed to load translation for CKEditor: Error: Cannot find module './en.js' @ https://project.intermesh.net/assets/frontend/main.d41552d17a70c360d7f8.js:0
+[ 2391191ms] [LOG] {resource: push.67248, macros: false, previewContext: /api/v3/projects/4, options: Object, type: full} @ https://project.intermesh.net/assets/frontend/src_vendor_ckeditor_ckeditor_js.6872842d147197a9d7e1.js:0
+[ 2391319ms] [WARNING] toolbarview-item-unavailable {name: macroList} 
+Read more: https://ckeditor.com/docs/ckeditor5/latest/support/error-codes.html#error-toolbarview-item-unavailable @ https://project.intermesh.net/assets/frontend/src_vendor_ckeditor_ckeditor_js.6872842d147197a9d7e1.js:0
+[ 2391352ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://project.intermesh.net/api/v3/versions/available_projects?filters=%5B%7B%22id%22%3A%7B%22operator%22%3A%22%3D%22%2C%22values%22%3A%5B%224%22%5D%7D%7D%5D:0
+[ 2395331ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2395331ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2395331ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2395331ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2395365ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/20052851884e755ec8c206ce825505dd?default=404&secure=true:0
+[ 2396484ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2396484ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2396485ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2396485ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2396609ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/20052851884e755ec8c206ce825505dd?default=404&secure=true:0
+[ 2397635ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://project.intermesh.net/two_factor_authentication/request:0
+[ 2397640ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2397640ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2397641ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2397641ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2398478ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://project.intermesh.net/login?back_url=https%3A%2F%2Fproject.intermesh.net%2Fprojects:0
+[ 2398478ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://project.intermesh.net/login?back_url=https%3A%2F%2Fproject.intermesh.net%2Fprojects:0
+[ 2398484ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2398484ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2398484ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[ 2398484ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0

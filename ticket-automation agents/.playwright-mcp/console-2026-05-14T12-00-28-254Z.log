@@ -1,0 +1,14 @@
+[     372ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     372ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     372ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     373ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     649ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/20052851884e755ec8c206ce825505dd?default=404&secure=true:0
+[    1463ms] [WARNING] Failed to load translation for CKEditor: Error: Cannot find module './en.js' @ https://project.intermesh.net/assets/frontend/main.d41552d17a70c360d7f8.js:0
+[    1464ms] [LOG] {resource: push.67248, macros: false, previewContext: /api/v3/projects/412, options: Object, type: full} @ https://project.intermesh.net/assets/frontend/src_vendor_ckeditor_ckeditor_js.6872842d147197a9d7e1.js:0
+[    1552ms] [WARNING] toolbarview-item-unavailable {name: macroList} 
+Read more: https://ckeditor.com/docs/ckeditor5/latest/support/error-codes.html#error-toolbarview-item-unavailable @ https://project.intermesh.net/assets/frontend/src_vendor_ckeditor_ckeditor_js.6872842d147197a9d7e1.js:0
+[    1604ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://project.intermesh.net/api/v3/versions/available_projects?filters=%5B%7B%22id%22%3A%7B%22operator%22%3A%22%3D%22%2C%22values%22%3A%5B%22412%22%5D%7D%7D%5D:0

@@ -1,0 +1,250 @@
+- generic [active] [ref=e1]:
+  - generic: 
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Top Menu" [level=1] [ref=e5]
+        - text:  
+        - link "Click here to skip over the menu and go to the content" [ref=e6] [cursor=pointer]:
+          - /url: ""
+          - text: Jump to content
+        - list [ref=e7]:
+          - listitem "View all projects" [ref=e8]:
+            - button "Select a project " [ref=e11] [cursor=pointer]:
+              - generic [ref=e12]: Select a project
+              - generic [ref=e13]: 
+          - listitem [ref=e14]:
+            - link "Open quick add menu" [ref=e15] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e16]: 
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - generic [ref=e19]: Search
+          - button "Search" [ref=e22] [cursor=pointer]:
+            - generic [ref=e24]: 
+        - list [ref=e25]:
+          - text: 
+          - listitem "To notification center" [ref=e26]:
+            - link [ref=e28] [cursor=pointer]:
+              - /url: /notifications
+              - generic [ref=e30]: 
+          - text:  
+          - listitem [ref=e31]:
+            - link "SS" [ref=e32] [cursor=pointer]:
+              - /url: "#"
+              - generic "Shubhanshu Sahu" [ref=e35]: SS
+    - main [ref=e37]:
+      - generic [ref=e38]:
+        - heading "Content" [level=1] [ref=e39]
+        - heading "IndiaMART Project Management System" [level=2] [ref=e40]:
+          - generic [ref=e42]: 
+          - text: IndiaMART Project Management System
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - heading "Welcome to IndiaMART Project Management & Tracking System" [level=2] [ref=e47]
+            - generic [ref=e48]:
+              - paragraph [ref=e49]: The "Welcome to IndiaMART Project Management & Tracking System" is a revolutionary platform designed to streamline and enhance the project management and tracking processes for businesses of all sizes. Developed & Designed by OpenProject, a leading project management tool for businesses, this innovative system is tailored to meet the specific needs of organizations seeking efficiency, transparency, and control over their projects. By offering a suite of tools and seamless integration with IndiaMART's services, this platform empowers organizations to manage projects more efficiently, collaborate effectively, and make informed decisions for successful project outcomes.
+              - paragraph [ref=e50]:
+                - strong [ref=e51]: "Key Features:"
+              - paragraph [ref=e52]: "Comprehensive Project Management: The system offers a comprehensive suite of project management tools, including project planning, task allocation, resource management, and timeline tracking. Users can create, assign, and monitor tasks, ensuring that every aspect of the project is accounted for."
+              - paragraph [ref=e53]: "Real-time Collaboration: The platform facilitates real-time collaboration among team members and stakeholders. It offers chat and messaging features, file sharing capabilities, and document version control, enabling seamless communication and information sharing."
+              - paragraph [ref=e54]: "Task Prioritization: Users can set task priorities, dependencies, and deadlines, ensuring that the most critical activities are addressed first. This feature helps organizations optimize their workflows and maintain project timelines."
+              - paragraph [ref=e55]: "Document and File Management: The system includes a centralized repository for project documents, allowing for easy storage, retrieval, and sharing of important files. Version control ensures that the most up-to-date information is always accessible."
+              - paragraph [ref=e56]: "Progress Tracking: IndiaMART's Project Management & Tracking System offers a visual dashboard that provides real-time insights into project progress. Users can monitor key performance indicators, identify bottlenecks, and make data-driven decisions to keep projects on track."
+              - paragraph [ref=e57]: "Reporting and Analytics: The platform generates detailed reports and analytics, helping organizations assess the performance of their projects, allocate resources more effectively, and make informed decisions for future projects."
+              - paragraph [ref=e58]: "Integration with IndiaMART Services: This system seamlessly integrates with other IndiaMART services, allowing users to leverage the platform's vast network of suppliers and services for their projects. This integration can help streamline procurement, sourcing, and other project-related activities."
+              - paragraph [ref=e59]: "Customization and Scalability: The system is highly customizable, accommodating the unique needs and workflows of different businesses. It is also scalable, making it suitable for both small businesses and large enterprises."
+              - paragraph [ref=e60]:
+                - strong [ref=e61]: "Benefits:"
+              - list [ref=e62]:
+                - listitem [ref=e63]: "Improved Project Efficiency: The platform simplifies project management, reducing the risk of delays and cost overruns."
+                - listitem [ref=e64]: "Enhanced Collaboration: Real-time communication and file sharing promote collaboration among team members and stakeholders."
+                - listitem [ref=e65]: "Data-Driven Decision Making: Detailed reporting and analytics enable organizations to make informed decisions for better project outcomes."
+                - listitem [ref=e66]: "Increased Transparency: The system's visibility into project progress fosters transparency and accountability."
+                - listitem [ref=e67]: "Access to IndiaMART's Ecosystem: Integration with IndiaMART's services provides access to a vast network of suppliers and resources."
+              - paragraph [ref=e68]:
+                - text: In case any issue or any support, Kindly mail at
+                - link "infosec@indiamart.com" [ref=e69] [cursor=pointer]:
+                  - /url: mailto:infosec@indiamart.com
+          - generic [ref=e70]:
+            - heading "Projects" [level=2] [ref=e73]
+            - paragraph [ref=e74]: Newest visible projects in this instance.
+            - list [ref=e75]:
+              - listitem [ref=e76]:
+                - text: 
+                - link "Product Search (Tech.)" [ref=e77] [cursor=pointer]:
+                  - /url: /projects/product-search-tech-dot
+                - text: (20/04/2026)
+              - listitem [ref=e78]:
+                - text: 
+                - link "Catalog AI Auditor" [ref=e79] [cursor=pointer]:
+                  - /url: /projects/catalog-ai-auditor
+                - text: (07/04/2026)
+              - listitem [ref=e80]:
+                - text: 
+                - link "APP Webview Lead Manager" [ref=e81] [cursor=pointer]:
+                  - /url: /projects/app-webview-lead-manager
+                - text: (06/04/2026)
+            - link "View all projects" [ref=e83] [cursor=pointer]:
+              - /url: /projects
+          - generic [ref=e84]:
+            - heading "New features" [level=2] [ref=e87]
+            - generic [ref=e89]:
+              - paragraph [ref=e90]: Read about new features and product updates.
+              - generic [ref=e91]:
+                - paragraph [ref=e92]:
+                  - text: "The release contains various new features and improvements:"
+                  - list [ref=e93]:
+                    - listitem [ref=e94]:  Activate notification date alerts for upcoming dates and overdue tasks.
+                    - listitem [ref=e95]:  We release two-factor authentication (2FA) for the Community edition.
+                    - listitem [ref=e96]:  The work week display option is now also added to the team planner.
+                    - listitem [ref=e97]:  List up to 3 people in a notification card when multiple people were involved in the changes.
+                - img [ref=e98]
+              - link "Learn more about the new features" [ref=e99] [cursor=pointer]:
+                - /url: https://www.openproject.org/blog/openproject-12-4-release
+          - generic [ref=e100]:
+            - heading "My account" [level=2] [ref=e103]
+            - list [ref=e104]:
+              - listitem [ref=e105]:
+                - text: 
+                - link "Profile" [ref=e106] [cursor=pointer]:
+                  - /url: /my/account
+              - listitem [ref=e107]:
+                - text: 
+                - link "My page" [ref=e108] [cursor=pointer]:
+                  - /url: /my/page
+              - listitem [ref=e109]:
+                - text: 
+                - link "Change password" [ref=e110] [cursor=pointer]:
+                  - /url: /my/password
+          - generic [ref=e111]:
+            - heading "Latest news" [level=2] [ref=e114]
+            - list [ref=e115]:
+              - listitem [ref=e116]:
+                - text: 
+                - generic [ref=e117]:
+                  - link "Product Approval" [ref=e118] [cursor=pointer]:
+                    - /url: /projects/content
+                  - text: ":"
+                  - link "Generic Secondary Mapping Check at PA OAP Screens" [ref=e119] [cursor=pointer]:
+                    - /url: /news/12-generic-secondary-mapping-check-at-pa-oap-screens
+                - generic [ref=e120]:
+                  - text: Added by
+                  - link "Jain Akshat" [ref=e121] [cursor=pointer]:
+                    - /url: /users/2418
+                  - text: at 2022-12-09
+                - paragraph
+              - listitem [ref=e122]:
+                - text: 
+                - generic [ref=e123]:
+                  - link "WebERP - Core" [ref=e124] [cursor=pointer]:
+                    - /url: /projects/weberp
+                  - text: ":"
+                  - link "Use OpenProject attachments instead of Google Docs" [ref=e125] [cursor=pointer]:
+                    - /url: /news/11-use-openproject-attachments-instead-of-google-docs
+                - generic [ref=e126]:
+                  - text: Added by
+                  - link "Anchit Jain" [ref=e127] [cursor=pointer]:
+                    - /url: /users/489
+                  - text: at 2022-05-03
+                - paragraph [ref=e128]: This communication is added as per the below mail thread received by Rajiv Ranjan Sinha. "Use Open Project Attachments instead of Google-Docs Links in Tickets"
+              - listitem [ref=e129]:
+                - text: 
+                - generic [ref=e130]:
+                  - link "WebERP - Core" [ref=e131] [cursor=pointer]:
+                    - /url: /projects/weberp
+                  - text: ":"
+                  - link "Using OpenProject for New developments / Bug tracking" [ref=e132] [cursor=pointer]:
+                    - /url: /news/10-using-openproject-for-new-developments-bug-tracking
+                - generic [ref=e133]:
+                  - text: Added by
+                  - link "Anchit Jain" [ref=e134] [cursor=pointer]:
+                    - /url: /users/489
+                  - text: at 2021-09-24
+                - paragraph [ref=e135]: "Mail subject for ( CSD/KCD/ Tele-Annual/ VOC/ NPS ) verticals: Movement to OpenProject for WebERP - New developments / Bug tracking"
+          - generic [ref=e136]:
+            - heading "OpenProject community" [level=2] [ref=e139]
+            - list [ref=e140]:
+              - listitem [ref=e141]:
+                - text: 
+                - link "User guides" [ref=e142] [cursor=pointer]:
+                  - /url: https://www.openproject.org/docs/user-guide/
+              - listitem [ref=e143]:
+                - text: 
+                - link "Shortcuts" [ref=e144] [cursor=pointer]:
+                  - /url: https://www.openproject.org/docs/user-guide/keyboard-shortcuts-access-keys/
+              - listitem [ref=e145]:
+                - text: 
+                - link "Community forum" [ref=e146] [cursor=pointer]:
+                  - /url: https://community.openproject.com/projects/openproject/forums
+              - listitem [ref=e147]:
+                - text: 
+                - link "Professional support" [ref=e148] [cursor=pointer]:
+                  - /url: https://www.openproject.org/pricing/#support
+              - listitem [ref=e149]:
+                - text: 
+                - link "OpenProject website" [ref=e150] [cursor=pointer]:
+                  - /url: https://www.openproject.org/?utm_source=unknown&utm_medium=op-instance&utm_campaign=website-home-screen
+              - listitem [ref=e151]:
+                - text: 
+                - link "Security alerts / Newsletter" [ref=e152] [cursor=pointer]:
+                  - /url: https://www.openproject.org/newsletter/?utm_source=unknown&utm_medium=op-instance&utm_campaign=newsletter-home-screen
+              - listitem [ref=e153]:
+                - text: 
+                - link "OpenProject blog" [ref=e154] [cursor=pointer]:
+                  - /url: https://www.openproject.org/blog
+              - listitem [ref=e155]:
+                - text: 
+                - link "Release notes" [ref=e156] [cursor=pointer]:
+                  - /url: https://www.openproject.org/docs/release-notes/
+              - listitem [ref=e157]:
+                - text: 
+                - link "Report a bug" [ref=e158] [cursor=pointer]:
+                  - /url: https://www.openproject.org/docs/development/report-a-bug/
+              - listitem [ref=e159]:
+                - text: 
+                - link "Development roadmap" [ref=e160] [cursor=pointer]:
+                  - /url: https://community.openproject.org/projects/openproject/roadmap
+              - listitem [ref=e161]:
+                - text: 
+                - link "Add and edit translations" [ref=e162] [cursor=pointer]:
+                  - /url: https://www.openproject.org/docs/development/translate-openproject/
+              - listitem [ref=e163]:
+                - text: 
+                - link "API documentation" [ref=e164] [cursor=pointer]:
+                  - /url: https://www.openproject.org/docs/api/
+          - generic [ref=e165]:
+            - generic [ref=e166]:
+              - img [ref=e167]
+              - generic [ref=e169]:
+                - generic [ref=e170]: 
+                - text: Upgrade to Enterprise edition
+                - paragraph [ref=e171]: The OpenProject Enterprise edition builds on top of the Community edition. It includes Enterprise add-ons and professional support mainly aimed at organizations with more than 10 users that manage business critical projects with OpenProject.
+                - paragraph [ref=e172]: Become a hero! Developers need to pay their bills, too. By upgrading to the Enterprise edition, you will be supporting this open source community effort and contributing to its development, maintenance and continuous improvement.
+                - paragraph [ref=e173]: We deliver the confidence of a tested and supported enterprise-class project management software - with Open Source and an open mind.
+            - generic [ref=e174]:
+              - link "More information" [ref=e175] [cursor=pointer]:
+                - /url: https://www.openproject.org/enterprise-edition/?utm_source=unknown&utm_medium=community-edition&utm_campaign=home-screen
+                - text: More information
+                - generic [ref=e176]: 
+              - link "Upgrade now" [ref=e177] [cursor=pointer]:
+                - /url: https://www.openproject.org/pricing/
+                - generic [ref=e178]: 
+                - text: Upgrade now
+        - generic [ref=e179]:
+          - link "User guides" [ref=e180] [cursor=pointer]:
+            - /url: https://www.openproject.org/docs/user-guide/
+            - generic [ref=e181]: 
+            - text: User guides
+          - link "Glossary" [ref=e182] [cursor=pointer]:
+            - /url: https://www.openproject.org/docs/
+            - generic [ref=e183]: 
+            - text: Glossary
+          - link "Shortcuts" [ref=e184] [cursor=pointer]:
+            - /url: https://www.openproject.org/docs/user-guide/keyboard-shortcuts-access-keys/
+            - generic [ref=e185]: 
+            - text: Shortcuts
+          - link "Community forum" [ref=e186] [cursor=pointer]:
+            - /url: https://community.openproject.com/projects/openproject/forums
+            - generic [ref=e187]: 
+            - text: Community forum

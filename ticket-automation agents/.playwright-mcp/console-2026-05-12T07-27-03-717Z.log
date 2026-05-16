@@ -1,0 +1,9 @@
+[     832ms] [LOG] %cWelcome to GitLab!%c
+
+Does this page need fixes or improvements? Open an issue or contribute a merge request to help make GitLab more lovable. At GitLab, everyone can contribute!
+
+🤝 Contribute to GitLab: https://about.gitlab.com/community/contribute/
+🔎 Create a new GitLab issue: https://gitlab.com/gitlab-org/gitlab/-/issues/new
+ padding-top: 0.5em; font-size: 2em; padding-bottom: 0.5em; @ https://scm.intermesh.net/assets/webpack/hello.dfc38818.chunk.js:0
+[    5186ms] TypeError: Cannot read properties of null (reading 'classList')
+    at https://scm.intermesh.net/assets/webpack/main.a109df97.chunk.js:60:117182

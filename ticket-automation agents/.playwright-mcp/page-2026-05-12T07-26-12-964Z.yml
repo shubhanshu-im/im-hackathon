@@ -1,0 +1,209 @@
+- generic [ref=e1]:
+  - generic: 
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Top Menu" [level=1] [ref=e5]
+        - button "Expand project menu" [ref=e7] [cursor=pointer]:
+          - generic [ref=e8]: 
+          - text: 
+        - link "Click here to skip over the menu and go to the content" [ref=e9] [cursor=pointer]:
+          - /url: ""
+          - text: Jump to content
+        - list [ref=e10]:
+          - listitem "View all projects" [ref=e11]:
+            - button "Server Admin - Marketplace " [ref=e14] [cursor=pointer]:
+              - generic [ref=e15]: Server Admin - Marketplace
+              - generic [ref=e16]: 
+          - listitem [ref=e17]:
+            - link "Open quick add menu" [ref=e18] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e19]: 
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Search
+          - button "Search" [ref=e25] [cursor=pointer]:
+            - generic [ref=e27]: 
+        - list [ref=e28]:
+          - text: 
+          - listitem "To notification center" [ref=e29]:
+            - link "3" [ref=e48] [cursor=pointer]:
+              - /url: /notifications
+              - generic [ref=e33]: 
+              - generic [ref=e49]: "3"
+          - text:  
+          - listitem [ref=e34]:
+            - link "SS" [ref=e35] [cursor=pointer]:
+              - /url: "#"
+              - generic "Shubhanshu Sahu" [ref=e38]: SS
+    - generic [ref=e39]:
+      - text:                       
+      - main [ref=e40]:
+        - generic [ref=e41]:
+          - heading "Content" [level=1] [ref=e42]
+          - generic [ref=e53]:
+            - generic [ref=e54]:
+              - generic [ref=e57]:
+                - 'button "Status To Do: Edit" [ref=e62]': To Do
+                - 'button "Type Support: Edit" [ref=e67]': Support
+              - list:  
+            - generic [ref=e68]:
+              - generic [ref=e69]:
+                - form [ref=e76]:
+                  - generic [ref=e77]: Subject
+                  - textbox "Subject" [ref=e79]: New hire onboarding access request
+                - form [ref=e88]:
+                  - generic [ref=e89]: Description
+                  - generic [ref=e94]:
+                    - toolbar "Editor toolbar" [ref=e96]:
+                      - generic [ref=e97]:
+                        - button "Choose heading" [ref=e362]:
+                          - generic [ref=e100]: Choose heading
+                          - img
+                        - button "Bold" [ref=e102]:
+                          - img [ref=e103]
+                        - button "Italic" [ref=e105]:
+                          - img [ref=e106]
+                        - button "Strikethrough" [ref=e108]:
+                          - img [ref=e109]
+                        - button "Code" [ref=e112]:
+                          - img [ref=e113]
+                        - button "Insert code snippet" [ref=e115]:
+                          - img [ref=e116]
+                        - button "Link" [ref=e122]:
+                          - img [ref=e123]
+                        - button "Bulleted List" [pressed] [ref=e125]:
+                          - img [ref=e126]
+                        - button "Numbered List" [ref=e128]:
+                          - img [ref=e129]
+                        - button "To-do List" [ref=e131]:
+                          - img [ref=e132]
+                        - button "Insert image" [ref=e135]:
+                          - img [ref=e136]
+                      - button "Show more items" [ref=e140]:
+                        - img [ref=e141]
+                    - textbox "Rich Text Editor, main" [active] [ref=e146]:
+                      - paragraph [ref=e147]: "Requested access (per LMS-ES KT) :"
+                      - list [ref=e363]:
+                        - listitem [ref=e364]: "Devtron: deployment and infrastructure management platform"
+                        - listitem [ref=e365]:
+                          - text: "- Dev Kibana/Elastic:"
+                          - link "http://dev-lms-contact-engine.internal.imutils.com:5601/" [ref=e366] [cursor=pointer]:
+                            - /url: http://dev-lms-contact-engine.internal.imutils.com:5601/
+                        - listitem [ref=e367]:
+                          - text: "- Prod Kibana/Elastic:"
+                          - link "http://dev-lms-contact-engine.internal.imutils.com:5602/" [ref=e368] [cursor=pointer]:
+                            - /url: http://dev-lms-contact-engine.internal.imutils.com:5602/
+                        - listitem [ref=e369]: "- Zabbix: infrastructure and system monitoring"
+                        - listitem [ref=e370]: "- Grafana: infrastructure and system monitoring"
+                        - listitem [ref=e371]:
+                          - text: "- LMS terms and data elements Doc:"
+                          - link "https://docs.google.com/document/d/12Gnl0PLolmwvlEbO4fJpG8EWZQKQ3avDrUYexOwq2Yo/edit?tab=t.0" [ref=e372] [cursor=pointer]:
+                            - /url: https://docs.google.com/document/d/12Gnl0PLolmwvlEbO4fJpG8EWZQKQ3avDrUYexOwq2Yo/edit?tab=t.0
+                        - listitem [ref=e373]:
+                          - text: "- Elastic Queries Doc:"
+                          - link "https://docs.google.com/document/d/1nJsO7621ycs1dMJlLwgcVrpK6KR48hdrU3ZpTsEW-hg/edit?usp=sharing" [ref=e374] [cursor=pointer]:
+                            - /url: https://docs.google.com/document/d/1nJsO7621ycs1dMJlLwgcVrpK6KR48hdrU3ZpTsEW-hg/edit?usp=sharing
+                        - listitem [ref=e375]:
+                          - text: "- LMS-ES Kibana Dashboard:"
+                          - link "https://imkibanaindia.intermesh.net/app/r/s/7DBgd" [ref=e376] [cursor=pointer]:
+                            - /url: https://imkibanaindia.intermesh.net/app/r/s/7DBgd
+                        - listitem [ref=e377]: "- lmscontactbook_gke_access_logs: Access logs bucket"
+                        - listitem [ref=e378]: "- lmssearch_application_log*: Application logs bucket"
+                        - listitem [ref=e379]:
+                          - text: "- Gitlab Repository (LMS Contactbook):"
+                          - link "https://scm.intermesh.net/indiamart/soa/lmscontactbook/-/tree/develop" [ref=e380] [cursor=pointer]:
+                            - /url: https://scm.intermesh.net/indiamart/soa/lmscontactbook/-/tree/develop
+                        - listitem [ref=e381]: "- LMS ARCH Sheet: https://docs.google.com/spreadsheets/d/1Ueir7UIOBri6YARTeQkcbDrhe-szUg1kw1ue04bRAQw/edit?gid=1645487501#gid=1645487501"
+                - generic [ref=e148]:
+                  - heading "People" [level=3] [ref=e151]
+                  - generic [ref=e152]:
+                    - generic [ref=e153]:
+                      - generic [ref=e156]: Assignee
+                      - form [ref=e163]:
+                        - generic [ref=e164]: Assignee
+                        - listbox [ref=e169]:
+                          - generic [ref=e171]:
+                            - generic [ref=e172]: Type to search
+                            - combobox [ref=e174]
+                    - generic [ref=e176]:
+                      - generic [ref=e179]: Accountable
+                      - form [ref=e186]:
+                        - generic [ref=e187]: Accountable
+                        - listbox [ref=e192]:
+                          - generic [ref=e194]:
+                            - generic [ref=e195]: Type to search
+                            - combobox [ref=e197]
+                - generic [ref=e199]:
+                  - heading "Estimates and time" [level=3] [ref=e202]
+                  - generic [ref=e203]:
+                    - generic [ref=e204]:
+                      - generic [ref=e207]: Estimated time
+                      - form [ref=e214]:
+                        - generic [ref=e215]: Estimated time
+                        - spinbutton "Estimated time" [ref=e217]: "0"
+                    - generic [ref=e218]:
+                      - generic [ref=e221]: Story Points
+                      - form [ref=e228]:
+                        - generic [ref=e229]: Story Points
+                        - spinbutton "Story Points" [ref=e231]
+                    - generic [ref=e232]:
+                      - generic [ref=e235]: Remaining hours
+                      - form [ref=e242]:
+                        - generic [ref=e243]: Remaining hours
+                        - spinbutton "Remaining hours" [ref=e245]: "0"
+                - generic [ref=e246]:
+                  - heading "Details" [level=3] [ref=e249]
+                  - generic [ref=e250]:
+                    - generic [ref=e251]:
+                      - generic [ref=e254]: Date
+                      - form [ref=e261]:
+                        - generic [ref=e262]: Start date
+                        - textbox [ref=e264]: no start date - no finish date
+                    - generic [ref=e265]:
+                      - generic [ref=e268]: Category
+                      - form [ref=e275]:
+                        - generic [ref=e276]: Category
+                        - listbox [ref=e279]:
+                          - generic [ref=e280]:
+                            - combobox [ref=e283]
+                            - generic "Clear all" [ref=e284] [cursor=pointer]:
+                              - generic: ×
+                    - generic [ref=e286]:
+                      - generic [ref=e289]: Version
+                      - form [ref=e296]:
+                        - generic [ref=e297]: Version
+                        - listbox [ref=e300]:
+                          - generic [ref=e301]:
+                            - combobox [ref=e304]
+                            - generic "Clear all" [ref=e305] [cursor=pointer]:
+                              - generic: ×
+                    - generic [ref=e307]:
+                      - generic [ref=e310]: Priority *
+                      - form [ref=e317]:
+                        - generic [ref=e318]: Priority
+                        - listbox [ref=e321]:
+                          - generic [ref=e323]:
+                            - generic [ref=e324]: Medium
+                            - combobox [ref=e326]
+                    - generic [ref=e328]:
+                      - generic [ref=e331]: JIRA Reference No
+                      - form [ref=e338]:
+                        - generic [ref=e339]: JIRA Reference No
+                        - textbox "JIRA Reference No" [ref=e341]
+              - generic [ref=e343]:
+                - heading "Attachments" [level=3] [ref=e346]
+                - generic "Add attachments" [ref=e348]:
+                  - button "Drop files here or click to add files" [ref=e349] [cursor=pointer]:
+                    - generic [ref=e350]:
+                      - generic [ref=e352]: 
+                      - generic [ref=e353]:
+                        - text: Drop files here
+                        - text: or click to add files
+            - generic [ref=e355]:
+              - button "Save" [ref=e356] [cursor=pointer]:
+                - generic [ref=e358]: 
+                - text: Save
+              - button "Cancel" [ref=e359] [cursor=pointer]:
+                - generic [ref=e361]: 
+                - text: Cancel

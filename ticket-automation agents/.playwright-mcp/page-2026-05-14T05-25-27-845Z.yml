@@ -1,0 +1,41 @@
+- generic [active] [ref=e1]:
+  - generic: 
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Top Menu" [level=1] [ref=e5]
+        - button "Expand project menu" [ref=e7] [cursor=pointer]:
+          - generic [ref=e8]: 
+          - text: 
+        - link "Click here to skip over the menu and go to the content" [ref=e9] [cursor=pointer]:
+          - /url: ""
+          - text: Jump to content
+        - list [ref=e10]:
+          - listitem "View all projects" [ref=e11]:
+            - button "Devops " [ref=e14] [cursor=pointer]:
+              - generic [ref=e15]: Devops
+              - generic [ref=e16]: 
+          - listitem [ref=e17]:
+            - link "Open quick add menu" [ref=e18] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e19]: 
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Search
+          - button "Search" [ref=e25] [cursor=pointer]:
+            - generic [ref=e27]: 
+        - list [ref=e28]:
+          - text: 
+          - listitem "To notification center" [ref=e29]:
+            - link [ref=e31] [cursor=pointer]:
+              - /url: /notifications
+              - generic [ref=e33]: 
+          - text:  
+          - listitem [ref=e34]:
+            - link "SS" [ref=e35] [cursor=pointer]:
+              - /url: "#"
+              - generic "Shubhanshu Sahu" [ref=e38]: SS
+    - generic [ref=e39]:
+      - text:                         
+      - main [ref=e40]:
+        - heading "Content" [level=1] [ref=e42]

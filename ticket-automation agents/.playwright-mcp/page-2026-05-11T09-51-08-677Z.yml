@@ -1,0 +1,420 @@
+- generic [ref=e1]:
+  - generic: 
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "Top Menu" [level=1] [ref=e5]
+        - button "Collapse project menu" [ref=e7] [cursor=pointer]:
+          - generic [ref=e8]: 
+          - text: 
+        - link "Click here to skip over the menu and go to the content" [ref=e9] [cursor=pointer]:
+          - /url: ""
+          - text: Jump to content
+        - list [ref=e10]:
+          - listitem "View all projects" [ref=e11]:
+            - button "Server Admin - Marketplace " [ref=e14] [cursor=pointer]:
+              - generic [ref=e15]: Server Admin - Marketplace
+              - generic [ref=e16]: 
+          - listitem [ref=e17]:
+            - link "Open quick add menu" [ref=e18] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e19]: 
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Search
+          - generic [ref=e24]:
+            - listbox [ref=e27]:
+              - generic [ref=e29]:
+                - generic [ref=e30]: Search ...
+                - combobox [ref=e32]
+            - button "Search" [ref=e33] [cursor=pointer]:
+              - generic [ref=e35]: 
+        - list [ref=e36]:
+          - listitem [ref=e37]:
+            - link "You are here:" [ref=e38] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e39]: 
+              - generic [ref=e40]: "You are here:"
+          - listitem "To notification center" [ref=e41]:
+            - link "3" [ref=e43] [cursor=pointer]:
+              - /url: /notifications
+              - generic [ref=e45]: 
+              - generic [ref=e46]: "3"
+          - listitem [ref=e47]:
+            - link "Help" [ref=e48] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e49]: 
+            - text: 
+          - listitem [ref=e50]:
+            - link "SS" [ref=e51] [cursor=pointer]:
+              - /url: "#"
+              - generic "Shubhanshu Sahu" [ref=e54]: SS
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - heading "Side Menu" [level=1] [ref=e57]
+        - button "Collapse project menu" [ref=e60] [cursor=pointer]:
+          - generic [ref=e62]: 
+        - list [ref=e64]:
+          - text:   
+          - listitem [ref=e65]:
+            - text: 
+            - generic [ref=e66]:
+              - link "Up" [ref=e67] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e68]: 
+              - link "Work packages" [ref=e69] [cursor=pointer]:
+                - /url: https://project.intermesh.net/projects/sa/work_packages
+            - list [ref=e70]:
+              - listitem [ref=e71]:
+                - generic [ref=e75]:
+                  - generic [ref=e76]:
+                    - generic [ref=e77]: Search saved views
+                    - textbox "Search saved views" [ref=e78]:
+                      - /placeholder: Search
+                    - generic [ref=e79]: 
+                  - list [ref=e82]:
+                    - listitem [ref=e91]:
+                      - generic [ref=e92]:
+                        - button "Favorite" [ref=e93] [cursor=pointer]:
+                          - generic [ref=e94]: 
+                          - text: Favorite
+                        - list [ref=e95]:
+                          - listitem [ref=e96]:
+                            - link "1 day ago Tickets" [ref=e97] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=5086
+                              - generic [ref=e98]: 1 day ago Tickets
+                          - listitem [ref=e99]:
+                            - link "10 days old tickets" [ref=e100] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=8731
+                              - generic [ref=e101]: 10 days old tickets
+                          - listitem [ref=e102]:
+                            - link "Bug/Client open Issues" [ref=e103] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=696
+                              - generic [ref=e104]: Bug/Client open Issues
+                          - listitem [ref=e105]:
+                            - link "Closed /Rejected Unassigned Tickets" [ref=e106] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=609
+                              - generic [ref=e107]: Closed /Rejected Unassigned Tickets
+                          - listitem [ref=e108]:
+                            - link "JFM25-all-assigned-ticket" [ref=e109] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=9777
+                              - generic [ref=e110]: JFM25-all-assigned-ticket
+                          - listitem [ref=e111]:
+                            - link "LAST 30 days Closed ticket" [ref=e112] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=1226
+                              - generic [ref=e113]: LAST 30 days Closed ticket
+                          - listitem [ref=e114]:
+                            - link "LAST 7 DAYS CLOSED TICKET" [ref=e115] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=704
+                              - generic [ref=e116]: LAST 7 DAYS CLOSED TICKET
+                          - listitem [ref=e117]:
+                            - link "Neeraj-tickets-categorywise" [ref=e118] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=11164
+                              - generic [ref=e119]: Neeraj-tickets-categorywise
+                          - listitem [ref=e120]:
+                            - link "OPEN - 20 DAY OLD TICKET" [ref=e121] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=695
+                              - generic [ref=e122]: OPEN - 20 DAY OLD TICKET
+                          - listitem [ref=e123]:
+                            - link "Open Tickets (Excluding Product Confirmation, Rejected, Closed)" [ref=e124] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=257
+                              - generic [ref=e125]: Open Tickets (Excluding Product Confirmation, Rejected, Closed)
+                          - listitem [ref=e126]:
+                            - link "PRODUCT CONFIRMATION" [ref=e127] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=705
+                              - generic [ref=e128]: PRODUCT CONFIRMATION
+                          - listitem [ref=e129]:
+                            - link "Security - All Open" [ref=e130] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=5687
+                              - generic [ref=e131]: Security - All Open
+                          - listitem [ref=e132]:
+                            - link "SYSDATE - PENDING / UNASSIGNED" [ref=e133] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=1558
+                              - generic [ref=e134]: SYSDATE - PENDING / UNASSIGNED
+                          - listitem [ref=e135]:
+                            - link "To Do Tickets" [ref=e136] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=610
+                              - generic [ref=e137]: To Do Tickets
+                          - listitem [ref=e138]:
+                            - link "Un-assign Open Ticket" [ref=e139] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=87
+                              - generic [ref=e140]: Un-assign Open Ticket
+                    - listitem [ref=e141]:
+                      - generic [ref=e142]:
+                        - button "Default" [ref=e143] [cursor=pointer]:
+                          - generic [ref=e144]: 
+                          - text: Default
+                        - list [ref=e145]:
+                          - listitem [ref=e146]:
+                            - link "All open" [ref=e147] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages
+                              - generic [ref=e148]: All open
+                          - listitem [ref=e149]:
+                            - link "Latest activity" [ref=e150] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_props=%7B%22c%22%3A%5B%22id%22%2C%22subject%22%2C%22type%22%2C%22status%22%2C%22assignee%22%2C%22updatedAt%22%5D%2C%22hi%22%3Afalse%2C%22g%22%3A%22%22%2C%22t%22%3A%22updatedAt%3Adesc%22%2C%22f%22%3A%5B%7B%22n%22%3A%22status%22%2C%22o%22%3A%22o%22%2C%22v%22%3A%5B%5D%7D%5D%7D
+                              - generic [ref=e151]: Latest activity
+                          - listitem [ref=e152]:
+                            - link "Recently created" [ref=e153] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_props=%7B%22c%22%3A%5B%22id%22%2C%22subject%22%2C%22type%22%2C%22status%22%2C%22assignee%22%2C%22createdAt%22%5D%2C%22hi%22%3Afalse%2C%22g%22%3A%22%22%2C%22t%22%3A%22createdAt%3Adesc%22%2C%22f%22%3A%5B%7B%22n%22%3A%22status%22%2C%22o%22%3A%22o%22%2C%22v%22%3A%5B%5D%7D%5D%7D
+                              - generic [ref=e154]: Recently created
+                          - listitem [ref=e155]:
+                            - link "Gantt chart" [ref=e156] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_props=%7B%22c%22%3A%5B%22id%22%2C%22type%22%2C%22subject%22%2C%22status%22%2C%22startDate%22%2C%22dueDate%22%2C%22duration%22%5D%2C%22tv%22%3Atrue%2C%22tzl%22%3A%22auto%22%2C%22tll%22%3A%22%7B%5C%22left%5C%22%3A%5C%22startDate%5C%22%2C%5C%22right%5C%22%3A%5C%22dueDate%5C%22%2C%5C%22farRight%5C%22%3A%5C%22subject%5C%22%7D%22%2C%22hi%22%3Atrue%2C%22g%22%3A%22%22%2C%22t%22%3A%22startDate%3Aasc%22%2C%22f%22%3A%5B%7B%22n%22%3A%22status%22%2C%22o%22%3A%22o%22%2C%22v%22%3A%5B%5D%7D%5D%7D
+                              - generic [ref=e157]: Gantt chart
+                          - listitem [ref=e158]:
+                            - link "Summary" [ref=e159] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages/report
+                              - generic [ref=e160]: Summary
+                          - listitem [ref=e161]:
+                            - link "Created by me" [ref=e162] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_props=%7B%22c%22%3A%5B%22id%22%2C%22subject%22%2C%22type%22%2C%22status%22%2C%22assignee%22%2C%22updatedAt%22%5D%2C%22hi%22%3Afalse%2C%22g%22%3A%22%22%2C%22t%22%3A%22updatedAt%3Adesc%2Cid%3Aasc%22%2C%22f%22%3A%5B%7B%22n%22%3A%22status%22%2C%22o%22%3A%22o%22%2C%22v%22%3A%5B%5D%7D%2C%7B%22n%22%3A%22author%22%2C%22o%22%3A%22%3D%22%2C%22v%22%3A%5B%22me%22%5D%7D%5D%7D
+                              - generic [ref=e163]: Created by me
+                          - listitem [ref=e164]:
+                            - link "Assigned to me" [ref=e165] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_props=%7B%22c%22%3A%5B%22id%22%2C%22subject%22%2C%22type%22%2C%22status%22%2C%22author%22%2C%22updatedAt%22%5D%2C%22hi%22%3Afalse%2C%22g%22%3A%22%22%2C%22t%22%3A%22updatedAt%3Adesc%2Cid%3Aasc%22%2C%22f%22%3A%5B%7B%22n%22%3A%22status%22%2C%22o%22%3A%22o%22%2C%22v%22%3A%5B%5D%7D%2C%7B%22n%22%3A%22assigneeOrGroup%22%2C%22o%22%3A%22%3D%22%2C%22v%22%3A%5B%22me%22%5D%7D%5D%7D
+                              - generic [ref=e166]: Assigned to me
+                    - listitem [ref=e167]:
+                      - generic [ref=e168]:
+                        - button "Public" [ref=e169] [cursor=pointer]:
+                          - generic [ref=e170]: 
+                          - text: Public
+                        - list [ref=e171]:
+                          - listitem [ref=e172]:
+                            - link "3 Day pending tickets" [ref=e173] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=9040
+                              - generic [ref=e174]: 3 Day pending tickets
+                          - listitem [ref=e175]:
+                            - link "5 days old ticket" [ref=e176] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=8028
+                              - generic [ref=e177]: 5 days old ticket
+                          - listitem [ref=e178]:
+                            - link "Assign-this-week" [ref=e179] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=8618
+                              - generic [ref=e180]: Assign-this-week
+                          - listitem [ref=e181]:
+                            - link "Close-this-week" [ref=e182] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=8617
+                              - generic [ref=e183]: Close-this-week
+                          - listitem [ref=e184]:
+                            - link "Infra JAS25" [ref=e185] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=10147
+                              - generic [ref=e186]: Infra JAS25
+                          - listitem [ref=e187]:
+                            - link "JFM26" [ref=e188] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=9447
+                              - generic [ref=e189]: JFM26
+                          - listitem [ref=e190]:
+                            - link "Kubernetes tasks" [ref=e191] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=9451
+                              - generic [ref=e192]: Kubernetes tasks
+                          - listitem [ref=e193]:
+                            - link "Open tickets by category" [ref=e194] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=9448
+                              - generic [ref=e195]: Open tickets by category
+                          - listitem [ref=e196]:
+                            - link "Previous week assigned tickets" [ref=e197] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=8875
+                              - generic [ref=e198]: Previous week assigned tickets
+                          - listitem [ref=e199]:
+                            - link "Previous week Closed tickets" [ref=e200] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=8876
+                              - generic [ref=e201]: Previous week Closed tickets
+                          - listitem [ref=e202]:
+                            - link "SecOps dashboard" [ref=e203] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=9058
+                              - generic [ref=e204]: SecOps dashboard
+                          - listitem [ref=e205]:
+                            - link "Security Tasks - Sandeep" [ref=e206] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=5591
+                              - generic [ref=e207]: Security Tasks - Sandeep
+                          - listitem [ref=e208]:
+                            - link "Security Tracker" [ref=e209] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=1894
+                              - generic [ref=e210]: Security Tracker
+                          - listitem [ref=e211]:
+                            - link "server admin todo tickets" [ref=e212] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=11874
+                              - generic [ref=e213]: server admin todo tickets
+                          - listitem [ref=e214]:
+                            - link "Server Admin-Client Issue" [ref=e215] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=4443
+                              - generic [ref=e216]: Server Admin-Client Issue
+                          - listitem [ref=e217]:
+                            - link "Server setup tasks" [ref=e218] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=9385
+                              - generic [ref=e219]: Server setup tasks
+                          - listitem [ref=e220]:
+                            - link "Server-setup-tickets-today" [ref=e221] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=11187
+                              - generic [ref=e222]: Server-setup-tickets-today
+                          - listitem [ref=e223]:
+                            - link "Servers-created" [ref=e224] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=9671
+                              - generic [ref=e225]: Servers-created
+                          - listitem [ref=e226]:
+                            - link "Shikha Secops tickets" [ref=e227] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=9654
+                              - generic [ref=e228]: Shikha Secops tickets
+                          - listitem [ref=e229]:
+                            - link "This week ticket status" [ref=e230] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=8581
+                              - generic [ref=e231]: This week ticket status
+                          - listitem [ref=e232]:
+                            - link "Today Tickets" [ref=e233] [cursor=pointer]:
+                              - /url: /projects/sa/work_packages?query_id=8582
+                              - generic [ref=e234]: Today Tickets
+          - text:            
+      - main [ref=e83]:
+        - generic [ref=e84]:
+          - heading "Content" [level=1] [ref=e85]
+          - generic [ref=e238]:
+            - generic [ref=e239]:
+              - generic [ref=e242]:
+                - 'button "Status To Do: Edit" [ref=e247]': To Do
+                - 'button "Type Support: Edit" [ref=e252]': Support
+              - list [ref=e253]:
+                - listitem [ref=e254]:
+                  - button "Activate zen mode" [ref=e256] [cursor=pointer]:
+                    - generic [ref=e258]: 
+                - listitem [ref=e259]:
+                  - button "" [ref=e260] [cursor=pointer]:
+                    - generic [ref=e261]: 
+            - generic [ref=e262]:
+              - generic [ref=e263]:
+                - form [ref=e270]:
+                  - generic [ref=e271]: Subject
+                  - textbox "Subject" [ref=e273]: New hire onboarding access request
+                - form [ref=e282]:
+                  - generic [ref=e283]: Description
+                  - generic [ref=e288]:
+                    - toolbar "Editor toolbar" [ref=e290]:
+                      - generic [ref=e291]:
+                        - button "Choose heading" [ref=e556]:
+                          - generic [ref=e294]: Choose heading
+                          - img
+                        - button "Bold" [ref=e296]:
+                          - img [ref=e297]
+                        - button "Italic" [ref=e299]:
+                          - img [ref=e300]
+                        - button "Strikethrough" [ref=e302]:
+                          - img [ref=e303]
+                        - button "Code" [ref=e306]:
+                          - img [ref=e307]
+                        - button "Insert code snippet" [ref=e309]:
+                          - img [ref=e310]
+                        - button "Link" [ref=e316]:
+                          - img [ref=e317]
+                        - button "Bulleted List" [pressed] [ref=e319]:
+                          - img [ref=e320]
+                        - button "Numbered List" [ref=e322]:
+                          - img [ref=e323]
+                        - button "To-do List" [ref=e325]:
+                          - img [ref=e326]
+                        - button "Insert image" [ref=e329]:
+                          - img [ref=e330]
+                      - button "Show more items" [ref=e334]:
+                        - img [ref=e335]
+                    - textbox "Rich Text Editor, main" [active] [ref=e340]:
+                      - paragraph [ref=e341]: "Requested access :"
+                      - paragraph [ref=e557]
+                      - list [ref=e558]:
+                        - listitem [ref=e559]: Grafana access
+                        - listitem [ref=e560]: "- Zabbix access"
+                        - listitem [ref=e561]: "- SCM self-service portal access"
+                        - listitem [ref=e562]: "- Developer role for SCM / self-service portal"
+                        - listitem [ref=e563]: "- OpenProject bucket developer access for: XMPP, Messaging, CSS, Debezium, LMS Elastic"
+                        - listitem [ref=e564]: "- VPN access"
+                        - listitem [ref=e565]: "- Shinker repo access"
+                        - listitem [ref=e566]: "- Shinker bucket access"
+                - generic [ref=e342]:
+                  - heading "People" [level=3] [ref=e345]
+                  - generic [ref=e346]:
+                    - generic [ref=e347]:
+                      - generic [ref=e350]: Assignee
+                      - form [ref=e357]:
+                        - generic [ref=e358]: Assignee
+                        - listbox [ref=e363]:
+                          - generic [ref=e365]:
+                            - generic [ref=e366]: Type to search
+                            - combobox [ref=e368]
+                    - generic [ref=e370]:
+                      - generic [ref=e373]: Accountable
+                      - form [ref=e380]:
+                        - generic [ref=e381]: Accountable
+                        - listbox [ref=e386]:
+                          - generic [ref=e388]:
+                            - generic [ref=e389]: Type to search
+                            - combobox [ref=e391]
+                - generic [ref=e393]:
+                  - heading "Estimates and time" [level=3] [ref=e396]
+                  - generic [ref=e397]:
+                    - generic [ref=e398]:
+                      - generic [ref=e401]: Estimated time
+                      - form [ref=e408]:
+                        - generic [ref=e409]: Estimated time
+                        - spinbutton "Estimated time" [ref=e411]: "0"
+                    - generic [ref=e412]:
+                      - generic [ref=e415]: Story Points
+                      - form [ref=e422]:
+                        - generic [ref=e423]: Story Points
+                        - spinbutton "Story Points" [ref=e425]
+                    - generic [ref=e426]:
+                      - generic [ref=e429]: Remaining hours
+                      - form [ref=e436]:
+                        - generic [ref=e437]: Remaining hours
+                        - spinbutton "Remaining hours" [ref=e439]: "0"
+                - generic [ref=e440]:
+                  - heading "Details" [level=3] [ref=e443]
+                  - generic [ref=e444]:
+                    - generic [ref=e445]:
+                      - generic [ref=e448]: Date
+                      - form [ref=e455]:
+                        - generic [ref=e456]: Start date
+                        - textbox [ref=e458]: no start date - no finish date
+                    - generic [ref=e459]:
+                      - generic [ref=e462]: Category
+                      - form [ref=e469]:
+                        - generic [ref=e470]: Category
+                        - listbox [ref=e473]:
+                          - generic [ref=e474]:
+                            - combobox [ref=e477]
+                            - generic "Clear all" [ref=e478] [cursor=pointer]:
+                              - generic: ×
+                    - generic [ref=e480]:
+                      - generic [ref=e483]: Version
+                      - form [ref=e490]:
+                        - generic [ref=e491]: Version
+                        - listbox [ref=e494]:
+                          - generic [ref=e495]:
+                            - combobox [ref=e498]
+                            - generic "Clear all" [ref=e499] [cursor=pointer]:
+                              - generic: ×
+                    - generic [ref=e501]:
+                      - generic [ref=e504]: Priority *
+                      - form [ref=e511]:
+                        - generic [ref=e512]: Priority
+                        - listbox [ref=e515]:
+                          - generic [ref=e517]:
+                            - generic [ref=e518]: Medium
+                            - combobox [ref=e520]
+                    - generic [ref=e522]:
+                      - generic [ref=e525]: JIRA Reference No
+                      - form [ref=e532]:
+                        - generic [ref=e533]: JIRA Reference No
+                        - textbox "JIRA Reference No" [ref=e535]
+              - generic [ref=e537]:
+                - heading "Attachments" [level=3] [ref=e540]
+                - generic "Add attachments" [ref=e542]:
+                  - button "Drop files here or click to add files" [ref=e543] [cursor=pointer]:
+                    - generic [ref=e544]:
+                      - generic [ref=e546]: 
+                      - generic [ref=e547]:
+                        - text: Drop files here
+                        - text: or click to add files
+            - generic [ref=e549]:
+              - button "Save" [ref=e550] [cursor=pointer]:
+                - generic [ref=e552]: 
+                - text: Save
+              - button "Cancel" [ref=e553] [cursor=pointer]:
+                - generic [ref=e555]: 
+                - text: Cancel

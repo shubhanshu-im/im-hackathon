@@ -1,0 +1,44 @@
+- generic [ref=e1]:
+  - generic: 
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic:
+        - heading "Top Menu" [level=1] [ref=e4]
+        - text:  
+        - link "Click here to skip over the menu and go to the content" [ref=e5] [cursor=pointer]:
+          - /url: ""
+          - text: Jump to content
+        - list
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - generic [ref=e8]: Search
+          - button "Search" [ref=e11] [cursor=pointer]:
+            - generic [ref=e13]: 
+        - list [ref=e14]:
+          - text:  
+          - listitem [ref=e15]:
+            - link "" [ref=e16] [cursor=pointer]:
+              - /url: /login
+              - text: 
+              - generic [ref=e17]: 
+            - text: "* *"
+    - main [ref=e19]:
+      - generic [ref=e20]:
+        - heading "Content" [level=1] [ref=e21]
+        - generic [ref=e22]:
+          - heading "Sign in" [level=1] [ref=e23]
+          - separator [ref=e24]
+          - generic [ref=e25]:
+            - generic [ref=e26]:
+              - generic "Username" [ref=e27]: Username *
+              - textbox "Username *" [active] [ref=e30]: shubhanshu.sahu@indiamart.com
+            - generic [ref=e31]:
+              - generic "Password" [ref=e32]: Password *
+              - textbox "Password *" [ref=e35]: Shubh@proj71
+            - generic [ref=e38]:
+              - checkbox "Stay logged in" [ref=e40]
+              - text: Stay logged in
+            - button "Sign in" [ref=e41] [cursor=pointer]
+            - link "Forgot your password?" [ref=e43] [cursor=pointer]:
+              - /url: /account/lost_password
+          - generic: "* * * * * "

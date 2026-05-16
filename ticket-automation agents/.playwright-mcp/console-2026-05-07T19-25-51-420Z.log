@@ -1,0 +1,106 @@
+[     368ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     369ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     369ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     369ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     659ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/20052851884e755ec8c206ce825505dd?default=404&secure=true:0
+[    1623ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/9bbc76421bb6375be70c76e875dc0f31?default=404&secure=true:0
+[    1624ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/b70101295ac6e7131002f2569da02056?default=404&secure=true:0
+[    1624ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/a15b1c1a192891352030d543dd947e39?default=404&secure=true:0
+[    1625ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/1cb16d62b83a743f3b2e6d3667838371?default=404&secure=true:0
+[    1625ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/5b2607f1510f86b7d98fc0d285046287?default=404&secure=true:0
+[    1630ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/525e2f62951461864630e000264b78c6?default=404&secure=true:0
+[    1633ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/4a33e83b37dc768751064d030bbb3a1d?default=404&secure=true:0
+[   22856ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[   22857ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[   22857ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[   22857ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[   23071ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/20052851884e755ec8c206ce825505dd?default=404&secure=true:0
+[   23261ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://project.intermesh.net/api/v3/grids/9/form:0
+[   23267ms] [ERROR] Returned HTTP HAL error resource %O The requested resource could not be found. @ https://project.intermesh.net/assets/frontend/main.d41552d17a70c360d7f8.js:0
+[   23272ms] ut
+[   23378ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://project.intermesh.net/api/v3/memberships/available_projects?filters=%5B%7B%22id%22%3A%7B%22operator%22%3A%22%3D%22%2C%22values%22%3A%5B%224%22%5D%7D%7D%5D:0
+[   24367ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/9064dd79fb9ccc4cc7c72dfee78514f8?default=404&secure=true:0
+[   24374ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/48e02dbe2bd2ab5a4e743fbe55b291b6?default=404&secure=true:0
+[   24419ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/8c7a855fde1f069d489f31940725b1a5?default=404&secure=true:0
+[   24589ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/deb50c2da985b6f8581944e5d7f235f5?default=404&secure=true:0
+[   24590ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/eb20854017330995126c4bfa68bd738f?default=404&secure=true:0
+[   24671ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/eda689c4fbd3ff4ae066ef41dda78546?default=404&secure=true:0
+[   24672ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/03ba0fb37516d0f8f289a5c29130428c?default=404&secure=true:0
+[   24673ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/476a5e5db5a883e1b046a76afb8f2dc6?default=404&secure=true:0
+[   24673ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/72c113a4a4ec309a473597df12f1e4c0?default=404&secure=true:0
+[   24674ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/7cad0cc79d559dd75de457a927eb5e6c?default=404&secure=true:0
+[   24682ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/48e02dbe2bd2ab5a4e743fbe55b291b6?default=404&secure=true:0
+[   24740ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/0e920da3d64a0c17e27e0a1553241931?default=404&secure=true:0
+[   24758ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/a6a703cad5f402d316e49a94904fad4a?default=404&secure=true:0
+[   24759ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/6725ff0d344e11a2ac46d383a6f381de?default=404&secure=true:0
+[   24759ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/2808820102e37049de5c98a6e89a6ec6?default=404&secure=true:0
+[   24760ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/79f5cafd98bd8969cc23813ccd8a25cf?default=404&secure=true:0
+[   24782ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/9064dd79fb9ccc4cc7c72dfee78514f8?default=404&secure=true:0
+[   24783ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/fb1216225b76ab65b6779add9bb50285?default=404&secure=true:0
+[   24837ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/0c26d16ca46f5e7ebde0eda672ad8466?default=404&secure=true:0
+[   24867ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/2de301e2ebb83d09d6c4cdba351fcc3b?default=404&secure=true:0
+[   24869ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/186730dc064f68cc7b3cadc846b8e78f?default=404&secure=true:0
+[   24879ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/95501244131535fa9f6a76b00666e02a?default=404&secure=true:0
+[   24880ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/a2fd2940c3c4e7e26450818a93c4ac04?default=404&secure=true:0
+[   24882ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/cdc0063ea92096c50d2a09c75edea225?default=404&secure=true:0
+[   24924ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/15c3232cda9d265d48a5e1e99185462c?default=404&secure=true:0
+[   24964ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/1ecf01de913069437895446574c979a4?default=404&secure=true:0
+[   24976ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/51821a8890cf67f5966ac51dcf08558e?default=404&secure=true:0
+[   24993ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/8c433df6b8c4ba3ac8ceff97684ee2c6?default=404&secure=true:0
+[   24994ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/8f36b1002d6871a9d954c40b0ee85eaa?default=404&secure=true:0
+[   24995ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/789fc33617c87efb90b6217e06af2d8b?default=404&secure=true:0
+[   25010ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/d335780a35dae49702bb4099db16891d?default=404&secure=true:0
+[   25071ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/f7fe0fe0efe9b53a6f6c1803422d18ab?default=404&secure=true:0
+[   25114ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/ad924453729b4f6c85090159c62aeb25?default=404&secure=true:0
+[   25118ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/c534fb34e1e1a60c5929261becb36695?default=404&secure=true:0
+[   25127ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/7b47440ad2e2f06838568b2ea23755ae?default=404&secure=true:0
+[   25128ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/6ee82b6b79a27d6f1bc7888a7e8adabf?default=404&secure=true:0
+[     368ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     369ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     369ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     369ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     659ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/20052851884e755ec8c206ce825505dd?default=404&secure=true:0
+[    1623ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/9bbc76421bb6375be70c76e875dc0f31?default=404&secure=true:0
+[    1624ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/b70101295ac6e7131002f2569da02056?default=404&secure=true:0
+[    1624ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/a15b1c1a192891352030d543dd947e39?default=404&secure=true:0
+[    1625ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/1cb16d62b83a743f3b2e6d3667838371?default=404&secure=true:0
+[    1625ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/5b2607f1510f86b7d98fc0d285046287?default=404&secure=true:0
+[    1630ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/525e2f62951461864630e000264b78c6?default=404&secure=true:0
+[    1633ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/4a33e83b37dc768751064d030bbb3a1d?default=404&secure=true:0
+[   44583ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[   44584ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[   44584ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[   44584ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[   44690ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/20052851884e755ec8c206ce825505dd?default=404&secure=true:0
+[     368ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     369ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     369ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     369ms] [WARNING] DEPRECATED: DI is instantiating a token "" that inherits its @Injectable decorator but does not provide one itself.
+This will become an error in a future version of Angular. Please add @Injectable() to the "" class. @ https://project.intermesh.net/assets/frontend/vendor.33d6a134e9b54c72f5ad.js:0
+[     659ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/20052851884e755ec8c206ce825505dd?default=404&secure=true:0
+[    1623ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/9bbc76421bb6375be70c76e875dc0f31?default=404&secure=true:0
+[    1624ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/b70101295ac6e7131002f2569da02056?default=404&secure=true:0
+[    1624ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/a15b1c1a192891352030d543dd947e39?default=404&secure=true:0
+[    1625ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/1cb16d62b83a743f3b2e6d3667838371?default=404&secure=true:0
+[    1625ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/5b2607f1510f86b7d98fc0d285046287?default=404&secure=true:0
+[    1630ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/525e2f62951461864630e000264b78c6?default=404&secure=true:0
+[    1633ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://secure.gravatar.com/avatar/4a33e83b37dc768751064d030bbb3a1d?default=404&secure=true:0
